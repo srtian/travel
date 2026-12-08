@@ -54,7 +54,7 @@ preTrip:
 reminders:
   - item: 申请斯里兰卡 ETA，保存批准截图，核对护照有效期
     when: 现在
-  - item: 确认 12 晚住宿：机场 1、Sigiriya 2、康提郊外家庭民宿 2、Nuwara Eliya 1、Ella 2、Udawalawe 1、Mirissa 1、加勒 2
+  - item: 确认 12 晚住宿：机场或尼甘布 1、Sigiriya 2、康提郊外家庭民宿 2、Nuwara Eliya 1、Ella 2、Udawalawe 1、Mirissa 1、加勒 2
     when: 尽快确认
   - item: 康提民宿订房时说明 12/28 想跟房东过一天（逛市场、一起做饭、村庙），确认费用和包含项
     when: 订房时
@@ -62,6 +62,8 @@ reminders:
     when: 订房时
   - item: 预约 12/24 夜间接机与晚到入住，确认司机联系方式
     when: 出发前两周
+  - item: 想去 12/25 尼甘布鱼市就把 12/24 改住尼甘布镇上；订房时问房东圣诞节早上鱼市开不开
+    when: 订房时
   - item: 12/30 Nanu Oya → Ella 火车开售当天订二等或三等指定席；核实 12/30 的上午班次
     when: 开售当天
   - item: 预约 1/1 Udawalawe 下午 safari 吉普，确认接人时间、是否含门票与服务费、单人包车价格与取消条件
