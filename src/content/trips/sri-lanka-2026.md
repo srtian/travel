@@ -17,7 +17,7 @@ travelTools:
     note: 中央文化基金官方售票入口；Polonnaruwa 等票种按参观日期查询。
   - title: 斯里兰卡铁路 · 时刻与公告
     url: https://www.railway.gov.lk/
-    note: 核对 12/30 Nanu Oya → Ella、1/4 Balapitiya 往返与 1/5 Galle → Colombo Fort 的实际班次。
+    note: 核对 12/30 Nanu Oya → Ella、1/5 Balapitiya 往返与 1/5 Galle → Colombo Fort 的实际班次。
   - title: 铁路指定席 · 官方预订
     url: https://seatreservation.railway.gov.lk/
     note: 12/30 茶山火车开售当天订座；1/5 沿海快车有座就订。
@@ -30,6 +30,9 @@ travelTools:
   - title: 野生动物保护部 · 国家公园 ePermit
     url: https://www.dwc.gov.lk/?page_id=544
     note: Udawalawe 门票与 Day Visitor ePermit 说明；safari 包含项在支付前确认。
+  - title: Divinguru Unawatuna · 船潜
+    url: https://travel.padi.com/dive-center/sri-lanka/divinguru-unawatuna/
+    note: 1/4 上午两潜；PADI 五星 IDC，Nitrox 免费，提前一周预约并注明 AOW。
   - title: 佛牙寺 · 参拜须知
     url: https://sridaladamaligawa.lk/faq/
     note: 开放时间、供奉时段、着装与售票方式。
@@ -43,14 +46,14 @@ preTrip:
   weather:
     summary: 12 月底至 1 月初，西南海岸已进入旱季；文化三角仍在东北季风尾声，12 月下旬午后可能有阵雨，Pidurangala 日落留了 12/25、12/26 两个傍晚。Nuwara Eliya 夜里十度上下，Ella 早晚偏凉，平原和海边白天炎热；逐日天气在出发前 7 天复核。
     typhoon: 山区仍可能遇到雷雨、山路滑坡或步道临时关闭；南部海域 12 月和 1 月初偶有风浪，观鲸可能取消。登山、山路转场、safari 和出海前 48 小时查看灾害管理中心预警，前一晚再问住处。
-  packing: 一个 40 升以内的背包加小随身包；轻量雨衣、抓绒或薄羽绒（Nuwara Eliya 夜里冷）、防滑徒步鞋、头灯（Pidurangala 下山必带）、速干衣、帽子、防晒、驱蚊、晕船药和防水手机袋；寺院参拜准备白色或浅色、遮肩过膝的衣服和一双袜子。
+  packing: 一个 40 升以内的背包加小随身包；轻量雨衣、抓绒或薄羽绒（Nuwara Eliya 夜里冷）、防滑徒步鞋、头灯（Pidurangala 下山必带）、速干衣、帽子、防晒、驱蚊、晕船药和防水手机袋；潜水证（实体卡或 PADI App）、潜水日志，自带面镜和潜水电脑更合适；寺院参拜准备白色或浅色、遮肩过膝的衣服和一双袜子。
   payment: 城市酒店与部分餐厅可刷卡；巴士、tuk-tuk、茶摊、寺院捐献、Pidurangala 门票与小店以卢比现金为主，常备零钱。到达机场后在正规 ATM 或柜台取现。
   apps:
     - Google 地图（收藏每日点位与离线地图）
     - PickMe（长途打车与 tuk-tuk）
     - WhatsApp（联系住处、司机、向导与船公司）
     - 天气与灾害预警
-  ticketTip: 城际以巴士和火车为主，每段转场控制在约 4 小时、换乘不超过一次；汽车只用在三处：12/24 深夜接机、12/25 机场 → Sigiriya、1/5 赶不上机场巴士时；其余只用短程 tuk-tuk。12/30 茶山火车开售当天订座；Polonnaruwa 可用 CCF 官网购票；safari、观鲸、Ella Rock 向导通过住处或运营方提前约好。
+  ticketTip: 城际以巴士和火车为主，每段转场控制在约 4 小时、换乘不超过一次；汽车只用在三处：12/24 深夜接机、12/25 机场 → Sigiriya、1/5 赶不上机场巴士时；其余只用短程 tuk-tuk。12/30 茶山火车开售当天订座；Polonnaruwa 可用 CCF 官网购票；safari、观鲸、船潜、Ella Rock 向导通过住处或运营方提前约好。
 reminders:
   - item: 申请斯里兰卡 ETA，保存批准截图，核对护照有效期
     when: 现在
@@ -58,7 +61,7 @@ reminders:
     when: 尽快确认
   - item: 康提民宿订房时说明 12/28 想跟房东过一天（逛市场、一起做饭、村庙），确认费用和包含项
     when: 订房时
-  - item: 加勒住处谈好 1/5 晚退房到 13:00；Mirissa 住处谈好 1/3 观鲸回来后洗澡或寄存
+  - item: 加勒住处谈好 1/5 晚退房到 14:00；Mirissa 住处谈好 1/3 观鲸回来后洗澡或寄存
     when: 订房时
   - item: 预约 12/24 夜间接机与晚到入住，确认司机联系方式
     when: 出发前两周
@@ -74,7 +77,11 @@ reminders:
     when: 12/30 晚上
   - item: 查看逐日天气、山区灾害预警与南部海况
     when: 出发前一周
-  - item: 核对 1/5 Galle → Colombo Fort 下午班次，有指定席就订；预约 1/5 上午按摩
+  - item: 预约 1/4 上午 Divinguru 两潜：注明 AOW、最近一次潜水时间，想潜 Rangoon 沉船就提前说；确认租装备、潜水电脑和取消条件
+    when: 出发前一周
+  - item: 确认旅行保险覆盖 30 米以内的休闲潜水，带好潜水证和日志
+    when: 出发前
+  - item: 核对 1/5 Galle → Colombo Fort 下午班次，有指定席就订；预约 1/5 中午 12:15 的 60 分钟按摩
     when: 出发前三天
   - item: 保存航班、住宿、火车票、safari 与观鲸确认截图，下载离线地图
     when: 出发前三天
@@ -88,19 +95,21 @@ tips:
   - 不沿运行铁轨步行或拍火车；九拱桥只用公共步道与观景位。
   - Udawalawe 选下午场 safari，避免 1/2 早上 5 点起、1/3 观鲸又早起；大象孤儿院只在平台上看喂奶，不接触、不骑象。
   - 观鲸受海况影响，所以 1/3 下午只排 1 小时沿海巴士；取消就在 Mirissa 海边多待半天。
-  - 1/4 不带行李去 Madu 河；1/5 加勒按摩、晚退房，下午坐沿海火车到 Fort，晚饭后坐机场高速巴士，赶不上就 PickMe。
+  - 1/4 上午在 Unawatuna 船潜两潜（离 1/6 起飞约 37 小时），下午古城步行；1/5 上午空手去 Madu 河，中午短按摩、14:00 晚退房，下午坐沿海火车到 Fort，晚饭后坐机场高速巴士，赶不上就 PickMe。
   - 日出日落时刻按各地经纬度推算，山体、云层和海况会改变实际可见时间。
   - 寺院参拜脱鞋、摘帽、遮肩过膝，不背对佛像拍照；拍人像先打招呼征得同意。
   - safari 和观鲸都不承诺看到动物；不投喂、不追堵。
   - 只用住处约好的司机、PickMe 和正规售票渠道，不跟随主动搭讪的“导游”去宝石店或买场外门票；吃饭找本地人常去的小店，不追网红店。
 budget:
-  total: LKR 160,000—270,000（约 US$470—800）
-  note: 仅统计页面列出的门票、活动、交通、餐饮与杂项；不含机票和住宿。门票按 2026 年公开价格估算，吉普、船游、向导与按摩按常见报价区间，以出发前和现场报价为准。
+  total: LKR 190,000—310,000（约 US$560—920）
+  note: 仅统计页面列出的门票、活动、交通、餐饮与杂项；不含机票和住宿。门票按 2026 年公开价格估算，吉普、船游、潜水、向导与按摩按常见报价区间，以出发前和现场报价为准。
   items:
     - - 门票与参拜（Pidurangala、Polonnaruwa、丹布勒、佛牙寺、植物园、大象孤儿院）
       - LKR 19,000—23,000
     - - 野生动物与船游（Udawalawe 门票与吉普、观鲸、Madu 河）
       - LKR 48,000—73,000
+    - - 船潜两潜（含租装备与潜水电脑）
+      - LKR 32,000—40,000
     - - 交通（接机、PickMe、巴士、火车、tuk-tuk）
       - LKR 30,000—50,000
     - - 餐饮
@@ -120,5 +129,5 @@ budget:
 5. **12/30—31 · Ella（2 晚）**：Nanu Oya 坐茶山火车到 Ella、傍晚九拱桥；Ella Rock 与跨年
 6. **1/1 · Udawalawe（1 晚）**：巴士下山，下午国家公园 safari
 7. **1/2 · Mirissa（1 晚）**：大象孤儿院看小象喂奶，Coconut Tree Hill 日落
-8. **1/3—4 · Galle（2 晚）**：清晨观鲸后到加勒；古城步行与 Madu 河红树林
-9. **1/5 · 返程**：按摩、晚退房，沿海火车到 Colombo Fort，夜里去机场；1/6 CMB 01:35 → SIN 08:10
+8. **1/3—4 · Galle（2 晚）**：清晨观鲸后到加勒；Unawatuna 船潜两潜，下午古城步行
+9. **1/5 · 返程**：上午 Madu 河红树林，短按摩、晚退房，沿海火车到 Colombo Fort，夜里去机场；1/6 CMB 01:35 → SIN 08:10
