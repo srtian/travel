@@ -1,110 +1,143 @@
 ---
 slug: sri-lanka-2026
-title: 斯里兰卡｜茶山徒步、野生象与古城慢行
-subtitle: 狮子岩、康提、Ella Rock、乌达瓦拉维与加勒
+title: 斯里兰卡｜古城日落、茶山火车、野生象与蓝鲸
+subtitle: Pidurangala、细懒猴夜行、康提本地生活与古庙、茶山步道、乌达瓦拉维、观鲸、潜水与巴瓦庄园
 region: 斯里兰卡
 startDate: "2026-12-24"
 endDate: "2027-01-05"
 cover: /assets/sri-lanka-cover.svg
-summary: 从文化三角到山地徒步，再到野生动物与海边古城。
+summary: 从文化三角到茶山火车，再到野生象、蓝鲸、沉船潜水与巴瓦庄园。公共交通为主，12 晚。
 order: 2
 travelTools:
   - title: 斯里兰卡 ETA · 电子入境许可
     url: https://www.eta.gov.lk/
     note: 出发前在官方入口申请或核对入境许可，保存批准截图。
-  - title: 文化三角 · 狮子岩与古迹电子票
+  - title: 文化三角 · 古迹电子票
     url: https://eservices.ccf.gov.lk/eticketing/landing
-    note: 中央文化基金官方售票入口；狮子岩等票种按参观日期查询。
-  - title: 斯里兰卡铁路 · 时刻与预订
+    note: 中央文化基金官方售票入口；Polonnaruwa 等票种按参观日期查询。
+  - title: 斯里兰卡铁路 · 时刻与公告
     url: https://www.railway.gov.lk/
-    note: 核对 12/29 山区线路及 1/4 Galle → Colombo Fort 沿海列车；加勒续住时改查 1/5。
+    note: 核对 12/30 Nanu Oya → Ella、1/5 Galle → Bentota 与 Bentota → Colombo Fort 的实际班次。
   - title: 铁路指定席 · 官方预订
     url: https://seatreservation.railway.gov.lk/
-    note: 查询实际开售日期、出发站与座位；有座且衔接合适再选山区火车。
+    note: 12/30 茶山火车开售当天订座；1/5 沿海快车有座就订。
+  - title: The Pekoe Trail · 茶山步道官方路况
+    url: https://thepekoetrail.org/
+    note: 12/31 走 Ella 周边（Stage 16 至 Demodara 螺旋环）前一天核对开放与湿滑预警。
+  - title: PickMe · 打车
+    url: https://pickme.lk/
+    note: 12/25 机场 → Sigiriya 长途车，以及 1/5 去机场的兜底。
   - title: 国家交通委员会 · 长途巴士
     url: https://www.ntc.gov.lk/
     note: 长途巴士线路参考；实际站点与早班请住处前一晚确认。
   - title: 野生动物保护部 · 国家公园 ePermit
     url: https://www.dwc.gov.lk/?page_id=544
-    note: Day Visitor ePermit 线上预约说明；safari 包含项在支付前确认。
+    note: Udawalawe 门票与 Day Visitor ePermit 说明；safari 包含项在支付前确认。
+  - title: Raja & the Whales · 伦理观鲸
+    url: https://rajaandthewhales.com/
+    note: 1/3 清晨 Mirissa 出海；遵守国际观鲸距离规范，含镇内免费 tuk-tuk 接送，提前 2–3 天在线预约。
+  - title: Divinguru Unawatuna · 船潜
+    url: https://travel.padi.com/dive-center/sri-lanka/divinguru-unawatuna/
+    note: 1/4 上午两潜；PADI 五星 IDC，Nitrox 免费，提前一周预约并注明 AOW。
+  - title: Lunuganga Estate · 巴瓦庄园导览
+    url: https://geoffreybawa.com/tours-2
+    note: 1/5 顺路停靠 Bentota 参观；每日 11:00 / 14:00 / 15:00 有导览，USD 20，普通花园导览无需预约。
   - title: 佛牙寺 · 参拜须知
     url: https://sridaladamaligawa.lk/faq/
     note: 开放时间、供奉时段、着装与售票方式。
-  - title: 科伦坡国家博物馆 · 参观资料
-    url: https://www.museum.gov.lk/v1/museum/colombo
-    note: 1/5 上午的文化参观候选；开放时间与展厅安排出发前再确认。
   - title: 灾害管理中心 · 天气与预警
     url: https://www.dmc.gov.lk/index.php?lang=en
-    note: 登山、山路转场和 safari 前 48 小时查看暴雨与滑坡预警。
+    note: 山路转场、Ella Rock、safari 与出海前 48 小时查看暴雨、滑坡与海况预警。
   - title: 央行 · 2026 公共假日
     url: https://www.cbsl.gov.lk/en/about/about-the-bank/bank-holidays-2026
-    note: 12/23 月圆节、12/25 圣诞等假日影响营业与人流。
+    note: 12/23 满月节、12/25 圣诞、1/1 元旦等假日影响巴士班次与人流。
 preTrip:
   weather:
-    summary: 12 月底至 1 月初，西南海岸通常比东北部更适合旅行，但文化三角和山区仍可能降雨。Ella 早晚偏凉，平原和海边白天炎热；逐日天气在出发前 7 天复核。
-    typhoon: 山区仍可能遇到雷雨、山路滑坡或步道临时关闭；登山、Ella Rock 与 safari 前 48 小时查看灾害管理中心预警，前一晚再问住处。
-  packing: 轻量雨衣、薄保暖层、防滑徒步鞋、登山杖（按需）、速干衣、帽子、防晒与驱蚊；徒步带水与备用头灯，寺院参拜准备长裤或过膝裙、遮肩上衣与袜子。
-  payment: 城市酒店与部分餐厅可刷卡；巴士、tuk-tuk、茶摊、寺院捐献与小店以卢比现金为主，常备零钱。到达机场后在正规 ATM 或柜台取现。
+    summary: 12 月底至 1 月初，西南海岸已进入旱季；文化三角仍在东北季风尾声，12 月下旬午后可能有阵雨，Pidurangala 日落留了 12/25、12/26 两个傍晚。Nuwara Eliya 夜里十度上下，Ella 早晚偏凉，平原和海边白天炎热；逐日天气在出发前 7 天复核。
+    typhoon: 山区仍可能遇到雷雨、山路滑坡或步道临时关闭；南部海域 12 月和 1 月初偶有风浪，观鲸可能取消。登山、山路转场、safari 和出海前 48 小时查看灾害管理中心预警，前一晚再问住处。
+  packing: 一个 40 升以内（7 kg 随身）的背包加小随身包；轻量雨衣、抓绒或薄羽绒（Nuwara Eliya 夜里冷）、防滑徒步鞋、头灯（Pidurangala 下山与细懒猴夜行必带）、长袜（山区防蚂蝗）、速干衣、帽子、防晒、驱蚊、晕船药和防水手机袋；潜水证（实体卡或 PADI App）、潜水日志，自带面镜和潜水电脑更合适；寺院参拜准备白色或浅色、遮肩过膝的衣服和一双袜子。
+  payment: 城市酒店与部分餐厅可刷卡；巴士、tuk-tuk、茶摊、寺院捐献、Pidurangala 门票与小店以卢比现金为主，常备零钱。到达机场后在正规 ATM 或柜台取现。
   apps:
     - Google 地图（收藏每日点位与离线地图）
-    - PickMe / Uber（城市打车与 tuk-tuk）
-    - WhatsApp（联系住处、司机与课程方）
+    - PickMe（长途打车与 tuk-tuk）
+    - WhatsApp（联系住处、司机、向导与船公司）
     - 天气与灾害预警
-  ticketTip: 城际优先公共交通，按各日交通章节确认班次和下车点；12/25 带行李参观石窟、1/2 safari 后南下保留直达汽车。狮子岩用 CCF 官方购票，佛牙寺在寺内购票，safari 提前确认包含项。
+  ticketTip: 城际以巴士和火车为主，每段转场控制在约 4 小时、换乘不超过一次；汽车只用在三处：12/24 深夜接机、12/25 机场 → Sigiriya、1/5 赶不上机场巴士时；其余只用短程 tuk-tuk。12/30 茶山火车开售当天订座；Polonnaruwa 可用 CCF 官网购票；safari、观鲸、船潜、细懒猴夜行与 Ella Rock 向导通过住处或运营方提前约好。
 reminders:
   - item: 申请斯里兰卡 ETA，保存批准截图，核对护照有效期
     when: 现在
-  - item: 确认主方案 12 晚住宿：机场 1、Sigiriya 2、Kandy 2、Ella 3、Udawalawe 1、Galle 2、Colombo 1
+  - item: 确认 12 晚住宿：机场或尼甘布 1、Sigiriya 2、康提郊外家庭民宿 2、Nuwara Eliya 1、Ella 2、Udawalawe 1、Mirissa 1、加勒 2
     when: 尽快确认
-  - item: 1/4 住宿优先选可更改方案；在订单截止前决定住科伦坡，还是加勒续住第三晚，并同步列车日期
-    when: 订房时记录更改期限
+  - item: 康提民宿订房时说明 12/28 想跟房东过一天（逛市场、一起做饭、村庙），确认费用和包含项
+    when: 订房时
+  - item: Mirissa 住处谈好 1/3 观鲸回来后洗澡或寄存；加勒 1/5 早上退房轻装北上，无需晚退房
+    when: 订房时
   - item: 预约 12/24 夜间接机与晚到入住，确认司机联系方式
     when: 出发前两周
-  - item: 确认 12/25 机场旅馆 → 丹布勒 → Sigiriya、1/2 Udawalawe → Galle 与 1/5 Colombo → CMB 直达接送
-    when: 出发前两周
-  - item: 核对 12/29 Kandy → Ella 全程列车与座位；改巴士时同时落实 Nuwara Eliya 接续班次、Ella 下车点及备用接驳
-    when: 开售时及出发前
-  - item: 预约 1/2 Udawalawe safari，确认接送、时长、包含项与取消条件
-    when: 出发前两周
-  - item: 预约 12/30 Ella 烹饪课，确认时段、地点、晚餐与接送；如已约其他日期，先确认能否更改
+  - item: 12/30 Nanu Oya → Ella 火车开售当天订二等或三等指定席；核实 12/30 的上午班次
+    when: 开售当天
+  - item: 预约 1/1 Udawalawe 下午 safari 吉普，确认接人时间、是否含门票与服务费、单人包车价格与取消条件
     when: 出发前一周
-  - item: 确认 12/31 Ella Rock 的道路起点、向导或 tuk-tuk 接送与天气，避免沿铁轨进入
-    when: 12/30 晚餐后复核
-  - item: 查看逐日天气、Ella Rock 步道与山区灾害预警
+  - item: 预约 1/4 上午 Divinguru 两潜：注明 AOW、最近一次潜水时间，想潜 Rangoon 沉船就提前说；确认租装备、潜水电脑和取消条件
     when: 出发前一周
-  - item: 向住处确认 1/1 Ella → Wellawaya → Udawalawe 巴士与末段接驳
-    when: 12/31 前
-  - item: 核对 1/4 沿海列车及科伦坡住处的 1/5 寄存、休息安排；选择加勒续住时改查 1/5 列车与独立寄存点
+  - item: 预约 1/3 Mirissa 观鲸（优先 Raja & the Whales），确认 06:00 集合与免费 tuk-tuk 接送、取消规则
+    when: 出发前 2–3 天
+  - item: 联系 Sigiriya 住处或当地生态向导预约 12/26 晚细懒猴丛林夜行（红光手电小团）
+    when: 12/25 入住时
+  - item: 请 Ella 住处约好 12/31 Ella Rock 向导（确认不走铁轨），并在 The Pekoe Trail 官网核对 Stage 16 路况作为备选
+    when: 12/30 晚上
+  - item: 查看逐日天气、山区灾害预警与南部海况
+    when: 出发前一周
+  - item: 确认旅行保险覆盖 30 米以内的休闲潜水，带好潜水证和日志
+    when: 出发前
+  - item: 核对 1/5 Galle → Bentota 与 Bentota → Colombo Fort 沿海火车班次；预约 1/4 傍晚加勒温和放松按摩
     when: 出发前三天
-  - item: 1/3 晚餐前确认末段方案；若住宿或车票的更改截止更早，则提前决定
-    when: 更改期限前
-  - item: 保存航班、住宿、车辆与 safari 确认截图，下载离线地图
+  - item: 保存航班、住宿、火车票、safari 与观鲸确认截图，下载离线地图
     when: 出发前三天
 tips:
-  - 主方案为加勒两晚＋科伦坡一晚，1/4 提前完成沿海转场，1/5 留给城市半日与返程休息；全程 12 晚、7 个住宿基地。
-  - 末段可换成加勒三晚、科伦坡不住宿，全程仍为 12 晚、6 个基地；1/5 早上转场、取消博物馆，视到达时间短逛或直接休息。19:00 从科伦坡去机场的安排不变。
-  - 灵活安排以房态、改订条件和实际班次为前提；1/4 两地住宿择一，不默认能临时续房。若有沿海交通中断预警，优先 1/4 转场。
-  - Ella 三晚按 12/29 转场休息、12/30 九拱桥或村路与烹饪课、12/31 Ella Rock 安排；长途转场后先留一个轻松日，登山后午休。
-  - Ella Rock 保留一次完整山地徒步；雨天、雷暴、路线不清或膝盖不适时，改成短程村路，天气稳定才考虑小亚当峰。
-  - 不沿运行铁轨步行或拍火车；九拱桥、Ella Rock 只用公共步道与观景位。
-  - 山区铁路以乘车日的实际开行区间为准。Kandy → Ella 全程通车且有合适座位才直接乘火车；不为追某一段风景增加多次接驳。
-  - 公共交通为主，长途换车尽量控制在一次；机场夜间接送、带行李参观石窟和 safari 后南下用汽车减轻搬运行李的负担。
+  - 骨架是逆时针一圈：文化三角 → 康提 → 茶山 → 南部野生动物 → 南部海岸；全程 12 晚、8 个住宿点，回程航班 1/6 01:35 不变。
+  - 每天转场控制在约 4 小时、换乘不超过一次；康提到 Ella 拆成两天，中间在 Nuwara Eliya 住一晚，换来下午的茶园与清晨的茶山火车。
+  - 12/25 坐 PickMe 直达 Sigiriya，替代约 6 小时、换两次车的巴士；丹布勒石窟挪到 12/27 去康提的路上。
+  - 不上狮子岩，改在 Pidurangala 岩顶看狮子岩日落；12/26 晚叠加一场红光细懒猴丛林夜行，不占白天时间。
+  - 12/28 在康提过一天本地人的生活：跟房东逛市场、一起做饭；下午精简植物园并顺访 14 世纪 Embekke 木雕古庙与 Lankatilaka，傍晚村庙供奉。
+  - 12/29 到 Nuwara Eliya 先核实 Pedro 茶厂是否开放（备选留到 Ella 的 AMBA 手工茶园），傍晚上 Single Tree Hill 看高原 360° 日落。
+  - Ella 只住 2 晚，住主街步行 10 分钟内；12/31 请向导走 Ella Rock，不沿铁轨；若遇雾或想换轻松路线，优先改走 The Pekoe Trail Stage 16（经九拱桥高处机位至 Demodara 螺旋铁路环，坐火车回 Ella），雷雨再改短途。
+  - 不沿运行铁轨步行或拍火车；九拱桥只用公共步道与观景位。
+  - Udawalawe 选下午场 safari，避免连续两天五点早起；1/2 大象孤儿院提前 20 分钟到场占后排长焦位，看小象从湖心岛涉水走出来喝奶。
+  - 1/3 观鲸优先选遵守国际距离规范的 Raja & the Whales；下午只排 1 小时沿海巴士到加勒，海况取消就在 Mirissa 多待半天。
+  - 1/4 上午 Unawatuna 船潜两潜（离 1/6 起飞约 37 小时），下午古城步行与城墙日落，傍晚做温和放松按摩；1/5 早上带 7 kg 包退房，顺路北上 Bentota 参观巴瓦 Lunuganga 庄园（零折返），午后直接坐沿海火车到 Colombo Fort，晚饭后坐机场高速巴士或 PickMe 去机场。
   - 日出日落时刻按各地经纬度推算，山体、云层和海况会改变实际可见时间。
-  - 12/30 九拱桥与短程村路二选一；小亚当峰仅替换 Ella Rock。Pidurangala 仅替换 Sigiriya 下午村路，17:00 下撤、17:45 前回接送点，不在岩顶等日落。
-  - 12/25 转场晚点时先取消村落散步；石窟仍可入场且距闭园至少约 2 小时才参观，条件不满足再顺延到 12/27，并提前落实行李寄存。
   - 寺院参拜脱鞋、摘帽、遮肩过膝，不背对佛像拍照；拍人像先打招呼征得同意。
-  - safari 不承诺看到野生象或其他动物；不投喂、不追堵，遇公园关闭就休息后继续行程，不临时改去 Yala。
-  - 只用提前约定的司机和正规售票渠道，不跟随主动搭讪的“导游”去宝石店或买场外门票。
+  - safari、夜行和观鲸都不承诺看到动物；不投喂、不追堵、不用白光直射夜行动物。
+  - 只用住处约好的司机、PickMe 和正规售票渠道，不跟随主动搭讪的“导游”去宝石店或买场外门票；吃饭找本地人常去的小店，不追网红店。
+budget:
+  total: LKR 195,000—315,000（约 US$580—940）
+  note: 仅统计页面列出的门票、活动、交通、餐饮与杂项；不含机票和住宿。门票按 2026 年公开价格估算，吉普、夜行、庄园导览、潜水、向导与按摩按常见报价区间，以出发前和现场报价为准。
+  items:
+    - - 门票与参拜（Pidurangala、Polonnaruwa、丹布勒、佛牙寺、植物园与古庙、大象孤儿院、巴瓦庄园）
+      - LKR 26,000—32,000
+    - - 野生动物与夜行（Udawalawe 门票与吉普、观鲸、细懒猴夜行）
+      - LKR 48,000—72,000
+    - - 船潜两潜（含租装备与潜水电脑）
+      - LKR 32,000—40,000
+    - - 交通（接机、PickMe、巴士、火车、tuk-tuk）
+      - LKR 28,000—48,000
+    - - 餐饮
+      - LKR 40,000—80,000
+    - - 向导、按摩、SIM 与杂项
+      - LKR 20,000—40,000
 ---
 
-# 斯里兰卡｜茶山徒步、野生象与古城慢行
+# 斯里兰卡｜古城日落、茶山火车、野生象与蓝鲸
 
-2026.12.24—2027.01.06 · 12 晚 · 独自出行
+2026.12.24—2027.01.06 · 12 晚 · 独自出行 · 公共交通为主
 
 1. **12/24 · Katunayake（1 晚）**：SIN 19:50 → CMB 21:10，机场附近住下
-2. **12/25—26 · Sigiriya（2 晚）**：丹布勒石窟寺、狮子岩
-3. **12/27—28 · Kandy（2 晚）**：佛牙寺、湖边与市场、植物园半日
-4. **12/29—31 · Ella（3 晚）**：12/29 茶山转场，12/30 九拱桥或村路＋烹饪课，12/31 Ella Rock
-5. **1/1 · Udawalawe（1 晚）**：巴士南下入住，1/2 清晨国家公园 safari
-6. **1/2—3 · Galle（2 晚）**：古城历史、街巷与城墙日落
-7. **1/4—5 · Colombo（1 晚）**：1/4 沿海火车到 Fort，1/5 城市半日后休息；19:00 去机场，1/6 CMB 01:35 → SIN 08:10。灵活时将 1/4 改为加勒续住，1/5 早上再转场。
+2. **12/25—26 · Sigiriya（2 晚）**：PickMe 直达，Pidurangala 看狮子岩日落；Polonnaruwa 骑行、村里慢骑与细懒猴丛林夜行
+3. **12/27—28 · 康提郊外家庭民宿（2 晚）**：顺路看丹布勒石窟，佛牙寺晚间供奉；跟房东过一天本地人的生活，下午顺访 Embekke 木雕古庙
+4. **12/29 · Nuwara Eliya（1 晚）**：巴士上茶山，核验参观茶厂，Single Tree Hill 看高原日落
+5. **12/30—31 · Ella（2 晚）**：Nanu Oya 坐茶山火车到 Ella、傍晚九拱桥；Ella Rock（或 Pekoe Trail 第 16 段至 Demodara 螺旋环）与跨年
+6. **1/1 · Udawalawe（1 晚）**：巴士下山，下午国家公园 safari
+7. **1/2 · Mirissa（1 晚）**：大象孤儿院看小象涉水喝奶，海边日落
+8. **1/3—4 · Galle（2 晚）**：清晨伦理观鲸后到加勒；Unawatuna 船潜两潜，下午古城步行、城墙日落与温和放松按摩
+9. **1/5 · 返程**：早退房轻装北上，顺路参观 Bentota 巴瓦 Lunuganga 庄园（零折返），午后沿海火车到 Colombo Fort，夜里去机场；1/6 CMB 01:35 → SIN 08:10
